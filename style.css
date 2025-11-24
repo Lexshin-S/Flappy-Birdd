@@ -1,0 +1,47 @@
+body {
+  background-color: #70c5ce;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+  position: relative;
+}
+
+canvas {
+  border: 3px solid #000;
+  border-radius: 10px;
+  background-color: #70c5ce;
+}
+
+/* Tampilan Game Over */
+#gameOverScreen {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  text-align: center;
+  background: rgba(0, 0, 0, 0.7);
+  color: #fff;
+  padding: 30px 40px;
+  border-radius: 15px;
+  display: none;
+}
+
+#gameOverScreen h1 {
+  margin-bottom: 10px;
+  font-size: 2em;
+}
+
+#gameOverScreen button {
+  margin-top: 10px;
+  background-color: #ffcc00;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 10px;
+  font-size: 1em;
+  cursor: pointer;
+}
+
+#gameOverScreen button:hover {
+  background-color: #ffdd33;
+}
